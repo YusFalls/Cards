@@ -1,4 +1,4 @@
-const CACHE='dlya-dvoih-v5';
+const CACHE='dlya-dvoih-v6';
 const FILES=['./','index.html','manifest.json','icon.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));
